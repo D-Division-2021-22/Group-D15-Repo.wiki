@@ -32,6 +32,28 @@ Welcome to the Group-D15-Repo wiki!
 |2.|no of operations|the machine should work fine for at least 8 to 10 attempts|
 |3.|cost|machine should be built with minimum budget|
 |4.|materials to be used|materials used to build,must be non toxic and light weight|
+# 1.3 identify client's objectives
+|SI.NO|objectives|
+|-----|----------|
+|1.|machine should be semi-automatic|
+|2.|machine should be poratable|
+|3.|machine should work continously for 3 hours|
+|4.|machine should be hygienic|
+|5.|machine should user friendly|
+# 1.4 identify constraints
+|SI.NO|Constraints|
+|-----|-----------|
+|1.|machine should cost below 3500|
+|2.|power of machine should be 500-1000watts|
+|3.|the capacity of model should be 5 liters|
+|4.|dimension of the model should be 2 cubic feet|
+|5.|weight of machine should be less around 2kg|
+|6.|speed of the machine should be 100rpm|
+# 1.5 Establish Functions
+|SI.NO|FUNCTIONS|
+|-----|---------|
+|1.|
+
 
 
 
