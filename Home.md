@@ -52,7 +52,10 @@ Welcome to the Group-D15-Repo wiki!
 # 1.5 Establish Functions
 |SI.NO|FUNCTIONS|
 |-----|---------|
-|1.|
+|1.|it should serve in definite quantities|
+|2.|should be auto cleaning|
+|3.|beep alert indication should be given after task completion|
+|4.|the machine should be portable|
 
 
 
