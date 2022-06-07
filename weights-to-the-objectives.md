@@ -23,6 +23,8 @@
 ![WhatsApp Image 2022-06-04 at 5 08 29 PM](https://user-images.githubusercontent.com/105410447/171999597-4f06ff99-c6c7-4f9d-9773-6f582216d0b0.jpeg)
 
 ![WhatsApp Image 2022-06-02 at 12 51 31 AM](https://user-images.githubusercontent.com/105410447/171999729-896d4f29-149b-487e-8960-2458acbb4504.jpeg)
+![WhatsApp Image 2022-06-07 at 9 09 54 PM](https://user-images.githubusercontent.com/105410447/172423188-850b9a02-94f8-4053-98e8-8048a71653ac.jpeg)
+
 
 
 # Task 3 : Justification for the scores given
