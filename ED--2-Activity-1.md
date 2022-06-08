@@ -1,4 +1,5 @@
-                     
+                  
+
 |Serial No| Functions from User Perspective| Functions from Designer perspective|
 |---------|--------------------------------|------------------------------------|
 |1| All ingredients in one compartment | All ingredients in one compartment |
