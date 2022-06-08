@@ -26,14 +26,14 @@ Welcome to the Group-D15-Repo wiki!
 |20.|time limit for completion of model|60 days|constraint|
 
 # 1.2 basic survey and requirements
-|SI.NO|observation from surveys|requirements|
+|SI.NO|observation from surveys| requirements|
 |-----|------------------------|------------|
-|1.|weight of machine|it should be easy to carry and transportable|
-|2.|no of operations|the machine should work fine for at least 8 to 10 attempts|
+|1.|weight of machine| it should be easy to carry and transportable|
+|2.|no of operations| the machine should work fine for at least 8 to 10 attempts|
 |3.|cost|machine should be built with minimum budget|
-|4.|materials to be used|materials used to build,must be non toxic and light weight|
+|4.|materials to be used| materials used to build, must be non toxic and light weight|
 # 1.3 identify client's objectives
-|SI.NO|objectives|
+|SI.NO |objectives|
 |-----|----------|
 |1.|machine should be semi-automatic|
 |2.|machine should be poratable|
@@ -41,7 +41,7 @@ Welcome to the Group-D15-Repo wiki!
 |4.|machine should be hygienic|
 |5.|machine should user friendly|
 # 1.4 identify constraints
-|SI.NO|Constraints|
+|SI.NO| Constraints |
 |-----|-----------|
 |1.|machine should cost below 3500|
 |2.|power of machine should be 500-1000watts|
@@ -57,6 +57,8 @@ Welcome to the Group-D15-Repo wiki!
 |3.|beep alert indication should be given after task completion|
 |4.|the machine should be portable|
 
+### Problem definition version 1.3 :-
+Build a Mixer which is automatic or semi-automatics which has a lid of transparent material which runs on battery which is of cylindrical shape and also user-friendly. The weight of the machine should be with in 2kg, with a capacity of 5L,the rotor must have at least 3 blades. It Size and dimension of machine must be 2 cubic feet and built with in 3500Rs. The dish must be ready in 2-3 mins. It should serve definite quantities, it should have auto cleaning and beep alert Indication should be given after task completion.
 
 
 
