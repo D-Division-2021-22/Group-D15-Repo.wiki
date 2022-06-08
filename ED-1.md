@@ -22,4 +22,4 @@
 |20.|time limit for completion of model|60 days| | | yes|
                
                         # Problem Definition
-Build a Mixer which is automatic or semi-automatics which has a lid of transparent material which runs on battery which is of cylindrical shape and also user-friendly. The weight of the machine should be with in 2kg, with a capacity of 5L,the rotor must have atleast 3 blades. It Size and dimension of machine must be 2 cubic feet and built with in 3500Rs. The dish must be ready in 2-3 mins. It should serve definite quantities, it should have auto cleaning and beep alert Indication should be given after task completion.
+Build a Mixer which is automatic or semi-automatics which has a lid of transparent material which runs on battery which is of cylindrical shape and also user-friendly. The weight of the machine should be with in 2kg, with a capacity of 5L,the rotor must have at least 3 blades. It Size and dimension of machine must be 2 cubic feet and built with in 3500Rs. The dish must be ready in 2-3 mins. It should serve definite quantities, it should have auto cleaning and beep alert Indication should be given after task completion.
