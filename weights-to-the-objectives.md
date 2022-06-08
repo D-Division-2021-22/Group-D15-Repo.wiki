@@ -36,17 +36,17 @@
  | |Portability|4|light weight|
  | |Use of standard parts|4|depends upon material|
  | |Cost|5|components use|
-|2||Safety|-|
+|2|Safety|-|
 ||Ease of use|+|
 ||Portability|0|
 ||Use of standard parts|0|Using of 3D printed parts |
 ||Cost|0|cost is approximately equal to an average mixer|
-|3||Safety|+|Completely packed with rubber grips|
+|3|Safety|+|Completely packed with rubber grips|
 ||Ease of use|+|Require simple inputs|
 ||Portability|0|Can be carried easily like an normal mixer|
 ||Use of standard parts|0|Using of 3D printed parts |
 ||Cost|0|cost is approximately equal to an average mixer|
-|4||Safety|+|Completely packed|
+|4|Safety|+|Completely packed|
 ||Ease of use|+|Fully automatic|
 ||Portability|-|large in size |
 ||Use of standard parts|-|Using of 3D printed parts |
