@@ -13,7 +13,6 @@
 
 
 
-
 ## Activity 2.2
 ### Subsystem List
 |SI.No|Subsystem|
