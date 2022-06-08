@@ -31,25 +31,20 @@
 
 | Design No.| Objective | Score Allocated | Justification for the Score |
 |-----------|-----------|-----------------|-----------------------------|
-|1|Safety|9|safety is important|
- ||Ease of use|7|requires simple input|
- | |Portability|4|light weight|
- | |Use of standard parts|4|depends upon material|
- | |Cost|5|components use|
-|2|Safety|-|
-||Ease of use|+|
-||Portability|0|
-||Use of standard parts|0|Using of 3D printed parts |
-||Cost|0|cost is approximately equal to an average mixer|
-|3|Safety|+|Completely packed with rubber grips|
-||Ease of use|+|Require simple inputs|
+|1|Safety|6| partially opened lid|
+||Ease of use|7| semiautomated  mixer|
+||Portability|9| Can be carried easily like an normal mixer|
+||Use of standard parts|5|Using of 3D printed parts |
+||Cost|9|cost is approximately equal to an average mixer|
+|2|Safety|+|Completely packed with rubber grips|
+||Ease of use|0|Require simple inputs|
 ||Portability|0|Can be carried easily like an normal mixer|
-||Use of standard parts|0|Using of 3D printed parts |
-||Cost|0|cost is approximately equal to an average mixer|
-|4|Safety|+|Completely packed|
+||Use of standard parts|-|Use of  complex 3D printed parts |
+||Cost|-|cost is approximately more than a average mixer|
+|3|Safety|+|Completely packed|
 ||Ease of use|+|Fully automatic|
 ||Portability|-|large in size |
-||Use of standard parts|-|Using of 3D printed parts |
+||Use of standard parts|0|Using of 3D printed parts |
 ||Cost|0|cost is approximately equal to an average mixer|
 
 
