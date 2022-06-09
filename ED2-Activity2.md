@@ -1,2 +1,3 @@
 # function tree
-<img src ="https://user-images.githubusercontent.com/105409910/171472889-0aef0283-6989-43af-931c-664d0b8c2941.png" width="129999299" height="600">
+![functn tree](https://user-images.githubusercontent.com/105409910/172756599-ae66fa85-1874-4270-aa7f-8e00aff2b6ef.png)
+
