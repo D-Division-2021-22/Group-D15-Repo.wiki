@@ -1,4 +1,4 @@
-## Activity 2.1
+## Activity 1
 ### Functional Clustering
 
 |INPUT|MIXING|CUTTING OF VEGETABLES|OUTPUT|
@@ -13,7 +13,7 @@
 
 
 
-## Activity 2.2
+## Activity 2
 ### Subsystem List
 |SI.No|Subsystem|
 |-----|---------|
