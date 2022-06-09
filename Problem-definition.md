@@ -4,7 +4,7 @@ Welcome to the Group-D15-Repo wiki!
 # 1.1 Question and answer
 |SI.NO|Question|Answer|Objective/Function/Constraint|
 |-----|--------|------|-----------------------------|
-|1.|should the machine be automated or manual?| semiautomated| objective|
+|1.|should the machine be automated or manual?| Automated| objective|
 |2.|should the machine be portable or fixed?|portable| function|
 |3.|weight of machine?|2kg|constraint|
 |4.|size and dimension of machine|2 cubic feet| constraint|
