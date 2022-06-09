@@ -1,8 +1,7 @@
 # Morphological chart
 |SI.NO|Sub functions|means 1|means 2|means 3|means 4|
 |-----|-------------|-------|-------|-------|-------|
-|1|Machine works on battery source|![image](https://user-images.githubusercontent.com/105409910/172679591-ddb5164f-228f-4f1b-9f58-fba9747e6b1e.png)|![image](https://user-images.githubusercontent.com/105409910/172680055-0bfd6901-0513-4ff5-a408-ff10394d8ba1.png)|![battery](https://user-images.githubusercontent.com/105409910/172695059-0a4a3a65-55f2-46c2-b0ec-a18db9a41740.jpeg)|
-|--|
+|1|Machine works on battery source|![12 V B](https://user-images.githubusercontent.com/105409910/172761614-7df3ccd5-e60e-4485-a76a-5131a4a90b2b.jpeg)|![image](https://user-images.githubusercontent.com/105409910/172680055-0bfd6901-0513-4ff5-a408-ff10394d8ba1.png)|![B4](https://user-images.githubusercontent.com/105409910/172761554-4e7cdc55-0662-4bd5-8e30-b34ea7da94ad.jpeg)|--|
 |2| 60 or 30 rmp dc motor|![60 rmp](https://user-images.githubusercontent.com/105409910/172759165-1827c3f6-4572-43fe-b130-8b75616d403d.jpeg)|![30](https://user-images.githubusercontent.com/105409910/172697014-598fba6d-e84a-4883-9a8a-3a8c24def5fe.jpeg)|![60 rmp](https://user-images.githubusercontent.com/105409910/172759268-1ec47c48-25df-4156-8dc8-c7ee476637e5.jpeg)
 |--|
 |3|Indication when the dish is ready|![image](https://user-images.githubusercontent.com/105409910/172684343-21757154-d8f8-4e5b-89f4-442f3154b80c.png)|![image](https://user-images.githubusercontent.com/105409910/172684483-6c50199f-e6e5-43f0-9401-1b90ddbebaaa.png)|![oled](https://user-images.githubusercontent.com/105409910/172695319-41a393fe-f8e6-4759-91f6-e8d78e892f44.jpeg)|
