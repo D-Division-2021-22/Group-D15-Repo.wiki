@@ -20,7 +20,7 @@
 |total||-2|21|35|34|
 # Task 3 : Concept Generation  
 ## Concept 1:
-![WhatsApp Image 2022-06-04 at 5 08 29 PM](https://user-images.githubusercontent.com/105410447/171999597-4f06ff99-c6c7-4f9d-9773-6f582216d0b0.jpeg)
+![WhatsApp Image 2022-06-04 at 5 08 29 PM](https://user-images.grcontent.com/105410447/171999597-4f06ff99-c6c7-4f9d-9773-6f582216d0b0.jpeg)
 ## Concept 2:
 ![WhatsApp Image 2022-06-02 at 12 51 31 AM](https://user-images.githubusercontent.com/105410447/171999729-896d4f29-149b-487e-8960-2458acbb4504.jpeg)
 ## Concept 3:
