@@ -1,6 +1,6 @@
 |SI.NO| Questions| Answers| Objective| Function | Constraint|
 |-----|----------|--------|----------|----------|-----------|
-|1.|should the machine be automated or manual?| semiautomated| yes|
+|1.|should the machine be automated or manual?| semi-automated | yes|
 |2.|should the machine be portable or fixed?|portable| | yes|
 |3.|weight of machine?|2kg| | | yes|
 |4.|size and dimension of machine|2 cubic feet| | | yes|
