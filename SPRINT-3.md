@@ -1,4 +1,4 @@
-#PHYSICAL IMPLEMENTATION 
+## PHYSICAL IMPLEMENTATION 
 
 1. 
 ![WhatsApp Image 2022-08-22 at 12 45 40 AM](https://user-images.githubusercontent.com/105410447/186071782-1a99773f-20ec-47c2-afb2-fe156139c44a.jpeg)
