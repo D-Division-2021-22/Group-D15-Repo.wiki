@@ -7,6 +7,8 @@
 ![blades](https://user-images.githubusercontent.com/105409910/186080094-1e6771c7-d788-48e7-ae7a-445beb7931eb.png)
 ## 4.complete 3D model.
 ![Screenshot (43)](https://user-images.githubusercontent.com/105409910/186081264-a8216b33-a310-465e-b368-0cd4148add54.png)
+![Screenshot (42)](https://user-images.githubusercontent.com/105409910/186081715-635b3f45-2b24-4276-823a-9301f1814fc9.png)
+
 
 
 # SPRINT 2: CIRCUIT CONNECTION  
