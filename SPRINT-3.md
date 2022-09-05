@@ -17,8 +17,6 @@
 
 
 # PERFORMANCE TESTING
-
-
-https://user-images.githubusercontent.com/105410447/186074568-71b8d24c-9f14-4d0b-b346-c74589e0c35e.mp4
+![WhatsApp-Video-2022-09-05-at-1 31 13-PM](https://user-images.githubusercontent.com/105410447/188399369-0e2995fa-59ee-4059-9615-2d1f26062ad4.gif)
 
 
